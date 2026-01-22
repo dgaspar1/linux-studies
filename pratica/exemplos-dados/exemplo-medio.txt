@@ -1,0 +1,34 @@
+Arquivo de tamanho médio para praticar o comando less.
+Este arquivo contém várias linhas de texto para que você possa
+navegar usando o less e seus comandos internos.
+
+Comandos úteis do less:
+- Espaço: próxima página
+- b: página anterior
+- q: sair
+- /texto: buscar
+- n: próximo resultado da busca
+- g: ir para o início
+- G: ir para o fim
+
+Este é um arquivo de exemplo com conteúdo suficiente para
+praticar a navegação. Você pode usar setas para navegar
+linha por linha também.
+
+Continue lendo para ver mais conteúdo...
+Linha 10 do arquivo.
+Linha 11 do arquivo.
+Linha 12 do arquivo.
+Linha 13 do arquivo.
+Linha 14 do arquivo.
+Linha 15 do arquivo.
+Linha 16 do arquivo.
+Linha 17 do arquivo.
+Linha 18 do arquivo.
+Linha 19 do arquivo.
+Linha 20 do arquivo.
+
+Mais algumas linhas para completar o arquivo.
+Este arquivo tem conteúdo suficiente para praticar less.
+Você pode buscar por palavras específicas.
+Experimente buscar por "linha" ou "arquivo".

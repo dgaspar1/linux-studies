@@ -1,0 +1,4 @@
+Este é um arquivo pequeno para praticar o comando cat.
+Contém apenas algumas linhas de texto.
+Perfeito para visualizar o conteúdo completo de uma vez.
+Útil para entender como o cat funciona.

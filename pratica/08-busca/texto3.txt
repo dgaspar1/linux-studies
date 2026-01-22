@@ -1,0 +1,3 @@
+Outro arquivo com ERRO em maiúsculas.
+E também erro em minúsculas.
+E mais um erro aqui.

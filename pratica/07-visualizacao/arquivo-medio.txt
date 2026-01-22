@@ -1,0 +1,15 @@
+Linha 1: Este arquivo tem tamanho médio
+Linha 2: Ideal para praticar o comando less
+Linha 3: Você pode navegar página por página
+Linha 4: Use espaço para próxima página
+Linha 5: Use 'b' para página anterior
+Linha 6: Use 'q' para sair
+Linha 7: Use '/' para buscar texto
+Linha 8: Use 'n' para próximo resultado
+Linha 9: Continue praticando
+Linha 10: Mais uma linha
+Linha 11: E mais outra
+Linha 12: Praticando less
+Linha 13: Navegação é importante
+Linha 14: Continue explorando
+Linha 15: Fim do arquivo médio

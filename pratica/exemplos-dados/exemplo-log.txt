@@ -1,0 +1,24 @@
+2024-01-15 10:00:01 [INFO] Sistema iniciado
+2024-01-15 10:00:05 [INFO] Carregando configurações
+2024-01-15 10:00:10 [INFO] Conexão com banco de dados estabelecida
+2024-01-15 10:01:15 [WARN] Cache expirado, recarregando
+2024-01-15 10:02:20 [INFO] Usuário joao conectado
+2024-01-15 10:02:25 [INFO] Usuário maria conectado
+2024-01-15 10:03:30 [ERROR] Falha ao processar requisição ID 12345
+2024-01-15 10:03:35 [INFO] Tentando novamente...
+2024-01-15 10:03:40 [INFO] Requisição processada com sucesso
+2024-01-15 10:04:50 [WARN] Alto uso de memória detectado: 85%
+2024-01-15 10:05:00 [INFO] Limpeza de cache executada
+2024-01-15 10:05:10 [INFO] Uso de memória normalizado: 60%
+2024-01-15 10:06:20 [INFO] Backup automático iniciado
+2024-01-15 10:07:30 [INFO] Backup automático concluído
+2024-01-15 10:08:40 [ERROR] Timeout na conexão com serviço externo
+2024-01-15 10:08:45 [INFO] Retentativa de conexão em 30 segundos
+2024-01-15 10:09:15 [INFO] Conexão restabelecida
+2024-01-15 10:10:25 [INFO] Usuário pedro desconectado
+2024-01-15 10:11:35 [WARN] Disco quase cheio: 90% utilizado
+2024-01-15 10:12:00 [INFO] Limpeza de arquivos temporários iniciada
+2024-01-15 10:12:30 [INFO] Limpeza concluída, espaço liberado: 2.5GB
+2024-01-15 10:13:40 [INFO] Relatório diário gerado
+2024-01-15 10:14:50 [INFO] Email de notificação enviado
+2024-01-15 10:15:00 [INFO] Sistema operando normalmente

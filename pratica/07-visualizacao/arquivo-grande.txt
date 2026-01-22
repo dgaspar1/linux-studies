@@ -1,0 +1,50 @@
+Linha 1: Arquivo grande para head e tail
+Linha 2: Use head para ver o início
+Linha 3: Use tail para ver o fim
+Linha 4: Especifique quantas linhas
+Linha 5: Pratique bastante
+Linha 6: Linha número 6
+Linha 7: Linha número 7
+Linha 8: Linha número 8
+Linha 9: Linha número 9
+Linha 10: Linha número 10
+Linha 11: Linha número 11
+Linha 12: Linha número 12
+Linha 13: Linha número 13
+Linha 14: Linha número 14
+Linha 15: Linha número 15
+Linha 16: Linha número 16
+Linha 17: Linha número 17
+Linha 18: Linha número 18
+Linha 19: Linha número 19
+Linha 20: Linha número 20
+Linha 21: Linha número 21
+Linha 22: Linha número 22
+Linha 23: Linha número 23
+Linha 24: Linha número 24
+Linha 25: Linha número 25
+Linha 26: Linha número 26
+Linha 27: Linha número 27
+Linha 28: Linha número 28
+Linha 29: Linha número 29
+Linha 30: Linha número 30
+Linha 31: Linha número 31
+Linha 32: Linha número 32
+Linha 33: Linha número 33
+Linha 34: Linha número 34
+Linha 35: Linha número 35
+Linha 36: Linha número 36
+Linha 37: Linha número 37
+Linha 38: Linha número 38
+Linha 39: Linha número 39
+Linha 40: Linha número 40
+Linha 41: Linha número 41
+Linha 42: Linha número 42
+Linha 43: Linha número 43
+Linha 44: Linha número 44
+Linha 45: Linha número 45
+Linha 46: Linha número 46
+Linha 47: Linha número 47
+Linha 48: Linha número 48
+Linha 49: Linha número 49
+Linha 50: Última linha do arquivo grande

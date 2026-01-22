@@ -1,0 +1,11 @@
+Nome,Idade,Cidade,Salário
+João Silva,28,São Paulo,5000
+Maria Santos,32,Rio de Janeiro,6500
+Pedro Oliveira,25,Belo Horizonte,4200
+Ana Costa,35,Brasília,7200
+Carlos Souza,29,Curitiba,5800
+Fernanda Lima,27,Porto Alegre,5100
+Ricardo Alves,31,Salvador,6000
+Juliana Rocha,26,Fortaleza,4800
+Lucas Martins,33,Recife,6800
+Patricia Gomes,30,Manaus,5500

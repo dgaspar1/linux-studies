@@ -1,0 +1,4 @@
+O gato é velho.
+O cachorro é velho.
+O pássaro é novo.
+O peixe é velho.

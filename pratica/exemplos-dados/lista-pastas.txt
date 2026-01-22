@@ -1,0 +1,2 @@
+aula-01-shell-ambiente-usuario.md
+lista-pastas.txt

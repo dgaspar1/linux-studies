@@ -1,0 +1,4 @@
+joao:1000:/home/joao:/bin/bash
+maria:1001:/home/maria:/bin/zsh
+pedro:1002:/home/pedro:/bin/bash
+ana:1003:/home/ana:/bin/bash

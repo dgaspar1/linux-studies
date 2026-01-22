@@ -1,0 +1,50 @@
+Linha 1: Este é um arquivo grande para praticar head e tail.
+Linha 2: Contém muitas linhas numeradas para facilitar a prática.
+Linha 3: Use head para ver as primeiras linhas.
+Linha 4: Use tail para ver as últimas linhas.
+Linha 5: Você pode especificar quantas linhas deseja ver.
+Linha 6: Por exemplo: head -n 5 arquivo.txt
+Linha 7: Ou: tail -n 10 arquivo.txt
+Linha 8: Este arquivo tem 50 linhas no total.
+Linha 9: Pratique os comandos e veja os resultados.
+Linha 10: Continue explorando os comandos de visualização.
+Linha 11: Cada linha tem um número para facilitar a identificação.
+Linha 12: Isso ajuda a entender qual parte do arquivo você está vendo.
+Linha 13: Head mostra o início do arquivo.
+Linha 14: Tail mostra o final do arquivo.
+Linha 15: Ambos são muito úteis para arquivos grandes.
+Linha 16: Especialmente quando você não quer ver tudo de uma vez.
+Linha 17: Arquivos de log são um exemplo comum.
+Linha 18: Você geralmente quer ver as últimas entradas.
+Linha 19: Ou as primeiras linhas para entender o formato.
+Linha 20: Continue praticando com este arquivo.
+Linha 21: Experimente diferentes números de linhas.
+Linha 22: Veja como head e tail se comportam.
+Linha 23: Compare os resultados entre os comandos.
+Linha 24: Isso ajudará a fixar o conhecimento.
+Linha 25: Você está na metade do arquivo agora.
+Linha 26: Ainda há mais conteúdo pela frente.
+Linha 27: Continue lendo ou praticando os comandos.
+Linha 28: Cada linha adiciona mais contexto.
+Linha 29: E mais oportunidades de prática.
+Linha 30: Use este arquivo para seus exercícios.
+Linha 31: Experimente combinar com outros comandos.
+Linha 32: Por exemplo: head -n 5 | tail -n 2
+Linha 33: Isso mostra as linhas 4 e 5 do arquivo.
+Linha 34: Pipes são muito poderosos no Linux.
+Linha 35: Combine comandos para resultados interessantes.
+Linha 36: Pratique bastante para ficar confortável.
+Linha 37: A prática leva à perfeição.
+Linha 38: Continue explorando e aprendendo.
+Linha 39: Você está quase no final do arquivo.
+Linha 40: Mais algumas linhas e terminamos.
+Linha 41: Linha 41 de 50.
+Linha 42: Linha 42 de 50.
+Linha 43: Linha 43 de 50.
+Linha 44: Linha 44 de 50.
+Linha 45: Linha 45 de 50.
+Linha 46: Linha 46 de 50.
+Linha 47: Linha 47 de 50.
+Linha 48: Linha 48 de 50.
+Linha 49: Linha 49 de 50.
+Linha 50: Última linha do arquivo! Prática completa.

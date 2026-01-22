@@ -1,0 +1,3 @@
+Este é um arquivo pequeno.
+Perfeito para praticar cat.
+Apenas algumas linhas.

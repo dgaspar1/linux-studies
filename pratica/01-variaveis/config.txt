@@ -1,0 +1,4 @@
+# Arquivo de Configuração
+PROJETO=MeuProjeto
+VERSÃO=1.0.0
+AMBIENTE=desenvolvimento

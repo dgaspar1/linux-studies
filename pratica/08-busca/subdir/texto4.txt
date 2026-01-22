@@ -1,0 +1,3 @@
+Arquivo em subdiretório.
+Também contém erro.
+Para testar busca recursiva.
